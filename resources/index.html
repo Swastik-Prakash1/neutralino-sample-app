@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>NeutralinoJs sample app</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div id="neutralinoapp">
+      <h1>NeutralinoJs</h1>
+      <div id="info"></div>
+      <br/>
+      <img src="/icons/logo.gif" alt="Neutralinojs" />
+      <br/><br/>
+
+      <button onclick="showMemory();">Memory Info</button>
+      <button onclick="openSaveDialog();">Save File Dialog</button>
+      <button onclick="openFolderDialog();">Open Folder Dialog</button>
+      <button onclick="runCommand();">Run Command</button>
+
+      <br/><br/>
+      <div id="output" style="font-family:monospace; font-size:13px; padding:10px;"></div>
+
+      <div>
+        <a href="#" onclick="openDocs();">Docs</a> &middot;
+        <a href="#" onclick="openTutorial();">Video tutorial</a>
+      </div>
+    </div>
+    <script src="/js/neutralino.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
